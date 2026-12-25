@@ -1,0 +1,13 @@
+{
+  "name": "git-mini",
+  "version": "1.0.0",
+  "description": "A zero-dependency Git implementation built from scratch in Node.js by Alok Singh (@ialksng).",
+  "bin": {
+    "minigit": "./bin/minigit.js"
+  },
+  "scripts": {
+    "start": "node bin/minigit.js"
+  },
+  "author": "Alok Singh (ialksng)",
+  "license": "MIT"
+}
